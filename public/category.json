@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Sci-Fi",
+    "description": "Futuristic and science fiction themed images",
+    "icon": "🚀"
+  },
+  {
+    "id": 2,
+    "name": "Fantasy",
+    "description": "Magical worlds, dragons, and mythical scenes",
+    "icon": "🐉"
+  },
+  {
+    "id": 3,
+    "name": "Anime",
+    "description": "Anime and manga style illustrations",
+    "icon": "🎌"
+  },
+  {
+    "id": 4,
+    "name": "Nature",
+    "description": "Landscapes, forests, mountains, and natural beauty",
+    "icon": "🌿"
+  },
+  {
+    "id": 5,
+    "name": "Space",
+    "description": "Planets, galaxies, and cosmic scenes",
+    "icon": "🌌"
+  },
+  {
+    "id": 6,
+    "name": "Technology",
+    "description": "Robots, AI, and futuristic tech visuals",
+    "icon": "🤖"
+  },
+  {
+    "id": 7,
+    "name": "Vehicles",
+    "description": "Cars, bikes, and futuristic transport",
+    "icon": "🚗"
+  },
+  {
+    "id": 8,
+    "name": "Lifestyle",
+    "description": "Daily life, workspace, and modern living",
+    "icon": "🏡"
+  },
+  {
+    "id": 9,
+    "name": "Abstract",
+    "description": "Creative abstract and artistic visuals",
+    "icon": "🎨"
+  },
+  {
+    "id": 10,
+    "name": "Steampunk",
+    "description": "Retro-futuristic mechanical designs",
+    "icon": "⚙️"
+  },
+  {
+    "id": 11,
+    "name": "History",
+    "description": "Ancient places, ruins, and historical scenes",
+    "icon": "🏛️"
+  },
+  {
+    "id": 12,
+    "name": "Horror",
+    "description": "Dark, scary, and horror-themed visuals",
+    "icon": "👻"
+  }
+]
